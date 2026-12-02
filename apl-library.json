@@ -1,0 +1,20 @@
+{
+  "name": "redis_om",
+  "package": "redis-om",
+  "version": "1.0.0",
+  "title": "مكتبة redis_om — نماذج ريديس للغة APL",
+  "description": "نماذج ريديس. كلمات عربية للغة APL تلف حزمة redis_om.",
+  "entry": "redis_om_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "redis-om"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "redis_om"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-redis_om"
+}
