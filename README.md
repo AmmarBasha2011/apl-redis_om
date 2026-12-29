@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة redis_om للغة APL
 
 نماذج ريديس. كلمات عربية للغة APL تلف حزمة Python الحقيقية `redis_om`.
